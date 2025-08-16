@@ -42,5 +42,6 @@ public class TaskThreeTests {
             Thread.sleep(20000);
             logger.info("...");
         }
+        //logger.info("Transactions processed. Test finished.");
     }
 }
