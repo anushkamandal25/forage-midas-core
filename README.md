@@ -5,7 +5,7 @@ I worked on two major parts: **Kafka transaction streaming** and **REST API deve
 
 ---
 
-## 📌 Part 1: Kafka Transactions
+## Part 1: Kafka Transactions
 
 ### Tasks
 1. **Kafka Setup**
@@ -27,7 +27,7 @@ I worked on two major parts: **Kafka transaction streaming** and **REST API deve
 
 ---
 
-## 📌 Part 2: REST API Development
+## Part 2: REST API Development
 
 ### Tasks
 1. **Endpoint Creation**
@@ -49,7 +49,7 @@ I worked on two major parts: **Kafka transaction streaming** and **REST API deve
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Language:** Java 17  
 - **Framework:** Spring Boot  
 - **Message Broker:** Apache Kafka  
@@ -57,7 +57,7 @@ I worked on two major parts: **Kafka transaction streaming** and **REST API deve
 
 ---
 
-## 🎯 Conclusion
+## Conclusion
 This project gave me hands-on experience in:
 - Handling **real-time financial transactions** with Kafka.  
 - Designing and testing **REST APIs** for data access.  
